@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-28T16:38:24.171794+00:00",
-  "count": 20,
+  "generatedAt": "2026-11-29T16:44:34.789515+00:00",
+  "count": 24,
   "items": [
     {
       "id": 1,
       "title": "World War Seven Adds Starburns Industries to Its Director Roster",
-      "summary": "Starburns Industries, le studio derrière Anomalisa, rejoint World War Seven en tant que partenaire spécialisé en stop-motion et animation. Cette collaboration renforce les capacités créatives de World War Seven dans les domaines de l'animation traditionnelle et hybride.",
-      "category": "Motion Graphics",
-      "categoryId": "motion",
-      "workflowImpact": "Accès à l'expertise en stop-motion et animation de Starburns Industries pour enrichir les productions et explorer de nouvelles directions créatives hybrides.",
+      "summary": "Starburns Industries, le studio derrière Anomalisa, rejoint World War Seven en tant que partenaire spécialisé en stop-motion et animation. Cette collaboration renforce les capacités créatives de l'agence dans les techniques d'animation traditionnelles et hybrides.",
+      "category": "3D & VFX",
+      "categoryId": "vfx",
+      "workflowImpact": "Les motion designers ont accès à une expertise reconnue en stop-motion et animation traditionnelle, permettant d'enrichir les productions avec des techniques narratives distinctives et de qualité cinématographique.",
       "colorPalette": [
-        "#2C1810",
-        "#D4A574",
-        "#1A1A1A",
+        "#2C3E50",
+        "#E8A87C",
+        "#D4AF6A",
         "#8B6F47",
-        "#E8D5C4"
+        "#3D2817"
       ],
       "source": "Motionographer",
       "link": "https://motionographer.com/news/world-war-seven-adds-starburns-industries-to-its-director-roster/",
       "date": "2026-11-24",
       "tags": [
         "stop-motion",
-        "Starburns Industries",
         "animation traditionnelle",
-        "direction artistique"
+        "Anomalisa",
+        "character animation"
       ],
       "styles": [
         "Cel Animation",
@@ -36,25 +36,25 @@
     {
       "id": 2,
       "title": "Gordon Howie | Broomsticks on Broadway",
-      "summary": "Gordon Howie crée une animation rétro rendant hommage aux comédies musicales classiques de la MGM, où une sorcière prépare une potion de danse. Une célébration du style cinématographique vintage combiné à l'animation contemporaine.",
+      "summary": "Gordon Howie crée une animation humoristique rendant hommage aux comédies musicales classiques de la MGM, où une sorcière tente de préparer une potion de danse. Une célébration du cinéma d'époque mêlant magie et chorégraphie.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Démontre l'efficacité du style 2D frame-by-frame pour recréer l'esthétique des productions classiques tout en maintenant une exécution moderne, utile pour les projets retro-chic.",
+      "workflowImpact": "Démontre comment intégrer des références cinématographiques vintage et des techniques d'animation classiques pour créer du contenu narratif riche avec humour et style rétro.",
       "colorPalette": [
-        "#8B4513",
+        "#C41E3A",
         "#FFD700",
-        "#1a1a2e",
-        "#FF6B6B",
-        "#4ECDC4"
+        "#1a1a1a",
+        "#E8D4B8",
+        "#4A7C59"
       ],
       "source": "Motionographer",
       "link": "https://motionographer.com/quickie/gordon-howie-broomsticks-on-broadway/",
       "date": "2026-11-24",
       "tags": [
         "Animation 2D",
-        "Style classique",
+        "MGM Style",
         "Cel Animation",
-        "Hommage MGM"
+        "Narration Visuelle"
       ],
       "styles": [
         "2D Frame-by-frame",
@@ -67,28 +67,29 @@
     {
       "id": 3,
       "title": "AH&Co. Studio | Birkenstock India’s Journey",
-      "summary": "AH&Co. Studio documente le parcours de Birkenstock en Inde à travers un film cinématographique capturant l'expansion de la marque dans 65+ magasins. Un récit visuel de croissance, mouvement et présence territoriale racontée comme un voyage continu.",
+      "summary": "AH&Co. Studio documente le parcours de Birkenstock en Inde à travers un film captivant mettant en scène 65+ magasins et l'expansion continue de la marque. Une narration visuelle célébrant le mouvement, les jalons et la croissance progressive du groupe.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Inspire les motion designers travaillant sur des projets de branding corporatif et storytelling spatial, montrant comment structurer visuellement une expansion géographique en narration cinématographique cohérente.",
+      "workflowImpact": "Référence inspirante pour construire des narratives visuelles immersives autour de données géographiques et de croissance commerciale, avec techniques de montage documentaire appliquées au motion design.",
       "colorPalette": [
-        "#8B6F47",
+        "#8B4513",
         "#D4A574",
-        "#E8DCC8",
-        "#2C2C2C",
-        "#F5E6D3"
+        "#F5E6D3",
+        "#2C3E50",
+        "#E8D5C4"
       ],
       "source": "Motionographer",
       "link": "https://motionographer.com/quickie/ahandco-studio-birkenstock-indias-journey/",
       "date": "2026-11-20",
       "tags": [
-        "Branding Films",
-        "Spatial Storytelling",
-        "Documentary Motion",
-        "Corporate Video"
+        "storytelling",
+        "documentary motion",
+        "branded content",
+        "geographic narrative"
       ],
       "styles": [
-        "Mixed Media"
+        "Mixed Media",
+        "Kinetic Typography"
       ],
       "changelog": false,
       "thumb": 1,
@@ -97,16 +98,16 @@
     {
       "id": 4,
       "title": "The Long Way to “I Do”: A Porsche Love Story, Hand-Painted Frame by Frame",
-      "summary": "Em Cooper réalise un court métrage peint à la main image par image racontant l'histoire d'amour d'un couple à travers la restauration d'une Porsche 1966. Un projet de cel animation et peinture traditionnelle fusionnant narration émotionnelle et artisanat.",
+      "summary": "Em Cooper réalise un court métrage poétique sur un couple et sa Porsche 1966 restaurée, entièrement peint à l'huile image par image. Un projet de cel animation aux techniques traditionnelles transformant l'automobile en œuvre d'art vivante.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Démontre l'impact émotionnel et commercial de combiner animation traditionnelle (peinture à la main) avec une narration de marque, inspirant les motion designers pour des campagnes haut de gamme authentiques.",
+      "workflowImpact": "Démontre l'efficacité du hand-painted frame-by-frame pour créer du contenu narratif émotionnel avec une esthétique premium, inspirant les approches hybrides entre animation traditionnelle et digital.",
       "colorPalette": [
-        "#8B4513",
-        "#D4A574",
-        "#2F1B0C",
-        "#E8D7C3",
-        "#A0522D"
+        "#C41E3A",
+        "#8B7355",
+        "#D4AF37",
+        "#2C3E50",
+        "#E8D4B8"
       ],
       "source": "Motionographer",
       "link": "https://motionographer.com/news/porsche-the-long-way-to-i-do-em-cooper-tonic-dna/",
@@ -115,11 +116,11 @@
         "cel animation",
         "hand-painted",
         "frame-by-frame",
-        "storytelling"
+        "directorial storytelling"
       ],
       "styles": [
-        "Cel Animation",
-        "2D Frame-by-frame"
+        "2D Frame-by-frame",
+        "Mixed Media"
       ],
       "changelog": false,
       "thumb": 0,
@@ -128,25 +129,25 @@
     {
       "id": 5,
       "title": "MAMMAL | Sequential Momentum",
-      "summary": "MAMMAL présente une série de nouveaux IDs pour TCM explorant chaque lettre « C » à travers des vignettes visuelles autonomes et des match cuts dynamiques connectant des moments de films iconiques. Les séquences renforcent l'identité visuelle de la marque par des mouvements précis et une cinématographie inspirée.",
+      "summary": "MAMMAL crée une série de vignettes pour TCM autour de lettres « C », utilisant des match cuts dynamiques pour connecter des moments de films iconiques. Chaque identifiant explore la personnalité unique de la lettre à travers un mouvement fluide et actif.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Cette approche de motion design basée sur les match cuts et les transitions fluides offre une source d'inspiration pour structurer des séquences complexes avec cohérence narrative et impact visuel maximal.",
+      "workflowImpact": "Démontre une technique de match cut avancée pour créer des transitions fluides entre des plans disparates, applicable à des projets de branding ou de générique TV.",
       "colorPalette": [
         "#1a1a1a",
         "#d4af37",
         "#c41e3a",
-        "#f5f5f5",
-        "#2c2c2c"
+        "#8b7355",
+        "#f5f5dc"
       ],
       "source": "Motionographer",
       "link": "https://motionographer.com/quickie/mammal-sequential-momentum/",
       "date": "2026-11-19",
       "tags": [
-        "match cuts",
+        "match cut",
+        "motion design",
         "TCM branding",
-        "sequential animation",
-        "motion design"
+        "générique TV"
       ],
       "styles": [
         "Kinetic Typography",
@@ -158,26 +159,57 @@
     },
     {
       "id": 6,
+      "title": "Styleframe & V3 Visuals Blend Performance With Perfume In Spec Mercedes Spot",
+      "summary": "Styleframe et V3 Visuals créent un spot spéculatif pour Mercedes fusionnant l'hypercar AMG ONE avec le parfum Club Black Eau de Parfum. Ce projet allie VFX photoréaliste, cinématographie numérique et design luxe.",
+      "category": "3D & VFX",
+      "categoryId": "vfx",
+      "workflowImpact": "Démontre l'efficacité du VFX photoréaliste pour des spots produits haut de gamme, offrant une approche hybride entre la cinématographie et l'animation 3D pour maximiser l'impact visuel et la sophistication.",
+      "colorPalette": [
+        "#000000",
+        "#2D2D2D",
+        "#D4AF37",
+        "#1A1A2E",
+        "#F5E6D3"
+      ],
+      "source": "Stash Media",
+      "link": "https://www.stashmedia.tv/styleframe-v3-visuals-blend-performance-with-perfume-in-spec-mercedes-spot/",
+      "date": "2026-11-29",
+      "tags": [
+        "photoréaliste",
+        "hypercar",
+        "luxury branding",
+        "VFX cinéma"
+      ],
+      "styles": [
+        "3D Photoréaliste",
+        "Mixed Media"
+      ],
+      "changelog": false,
+      "thumb": 2,
+      "imageUrl": "http://www.stashmedia.tv/wp-content/uploads/Mercedes-Club-Black-Eau-de-Parfum-spec-ad-by-Styleframe-V3-Visuals-STASH-MAGAZINE7-1920x1080.jpg"
+    },
+    {
+      "id": 7,
       "title": "Jungler Keeps it Hands-On for Action Against Hunger",
-      "summary": "Jungler réalise un film d'animation image par image cru et percutant pour Action Contre la Faim, dirigé par Margherita Premuroso en collaboration avec l'agence La Chose. Cette production française combine un style brut et direct pour sensibiliser aux enjeux humanitaires.",
+      "summary": "Jungler produit un film d'animation entièrement fait main pour Action Contre la Faim, réalisé par Margherita Premuroso avec l'agence La Chose. Ce projet combine une approche brute et viscérale avec des techniques d'animation traditionnelle pour sensibiliser sur l'humanitaire.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Démontre l'efficacité narrative de l'animation traditionnelle frame-by-frame pour créer un impact émotionnel fort dans les productions sociales et humanitaires.",
+      "workflowImpact": "Démontre l'efficacité narrative de l'animation traditionnelle pour les projets de sensibilisation, offrant une alternative authentique aux rendus 3D pour maximiser l'impact émotionnel.",
       "colorPalette": [
         "#2C2C2C",
-        "#E8E8E8",
-        "#D63C3C",
-        "#1A1A1A",
-        "#8B8B8B"
+        "#D4AF37",
+        "#8B4513",
+        "#E8DCC8",
+        "#3D3D3D"
       ],
       "source": "Stash Media",
       "link": "https://www.stashmedia.tv/jungler-gets-hands-on-for-action-against-hunger/",
       "date": "2026-11-27",
       "tags": [
-        "hand-animated",
-        "frame-by-frame",
+        "hand-drawn animation",
         "social impact",
-        "narrative design"
+        "directorial vision",
+        "character animation"
       ],
       "styles": [
         "2D Frame-by-frame",
@@ -188,27 +220,27 @@
       "imageUrl": "http://www.stashmedia.tv/wp-content/uploads/Action-Against-Hunger-Hunger-has-a-cure-ad-by-Junglar-and-La-Chose-STASH-MAGAZINE2-1920x1080.jpg"
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "The Art of Impact: Trizz Builds TaylorMade’s Beautiful Machine",
-      "summary": "Trizz Barcelona crée une campagne 3D/motion pour TaylorMade, transformant la physique de l'impact balle-club en visuels captivants en collaboration avec The Ebeling Group et Zambezi.",
+      "summary": "Trizz Barcelona crée une campagne 3D/motion pour TaylorMade en visualisant la physique du golf through stunning CG sequences. Collaboration entre l'agence Zambezi et la production The Ebeling Group dirigée par le CD Oriol Puig.",
       "category": "3D & VFX",
       "categoryId": "vfx",
-      "workflowImpact": "Démontre une approche hybride CG/motion pour valoriser les caractéristiques produit via la simulation physique et l'esthétique cinématographique.",
+      "workflowImpact": "Référence pour intégrer la simulation physique complexe et l'esthétique haute résolution dans des productions commerciales haut de gamme.",
       "colorPalette": [
-        "#1A1A1A",
-        "#D4AF37",
-        "#E8F4F8",
-        "#2C5282",
-        "#F5A623"
+        "#1a1a1a",
+        "#c41e3a",
+        "#f5f5f5",
+        "#2d5016",
+        "#d4af37"
       ],
       "source": "Stash Media",
       "link": "https://www.stashmedia.tv/the-art-of-impact-trizz-builds-taylormades-beautiful-machine/",
       "date": "2026-11-27",
       "tags": [
         "simulation physique",
-        "CG motion",
-        "product visualization",
-        "haute résolution"
+        "CG haute résolution",
+        "commercial de marque",
+        "motion 3D"
       ],
       "styles": [
         "3D Photoréaliste",
@@ -219,30 +251,29 @@
       "imageUrl": "http://www.stashmedia.tv/wp-content/uploads/TaylorMade-Beautiful-Machine-ad-by-Trizz-STASH-MAGAZINE-1920x1080.jpg"
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "The Stash x OFFF Montreal 2026 Panel Follow-Up Part 2",
-      "summary": "Deuxième partie de la suite du panel « Breaking Through » de Stash au festival OFFF Montreal 2026, où les panélistes répondent aux questions les plus fréquemment posées par l'audience. Une ressource de réflexion et de bonnes pratiques pour les motion designers professionnels.",
+      "summary": "Deuxième partie du suivi du panel BREAKING THROUGH du OFFF Montreal 2026, où les panélistes répondent aux questions les plus fréquemment posées par l'audience. Une ressource de réflexions et conseils directs de professionnels du motion design.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Accès à des insights et conseils directs de professionnels reconnus sur les défis et tendances actuels du motion design, applicables immédiatement aux projets en cours.",
+      "workflowImpact": "Accès à des insights et conseils pratiques de motion designers reconnus pour affiner sa stratégie créative et professionnelle.",
       "colorPalette": [
-        "#2D1B4E",
+        "#2D3E50",
         "#FF6B35",
         "#F7931E",
-        "#00D4FF",
+        "#00B4D8",
         "#1A1A1A"
       ],
       "source": "Stash Media",
       "link": "https://www.stashmedia.tv/the-stash-x-offf-montreal-2026-panel-follow-up-part-2/",
       "date": "2026-11-26",
       "tags": [
-        "panel discussion",
-        "best practices",
-        "industry insights",
-        "career development"
+        "OFFF",
+        "industrie motion design",
+        "panels professionnels",
+        "tendances"
       ],
       "styles": [
-        "Kinetic Typography",
         "Mixed Media"
       ],
       "changelog": false,
@@ -250,79 +281,291 @@
       "imageUrl": "http://www.stashmedia.tv/wp-content/uploads/Stash-Panel-BREAKING-THROUGH-at-OFFF-Montreal-2026-STASH-MAGAZINE.jpg"
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "Foldable Fun: FOREAL Launches Samsung Galaxy Z Fold8",
-      "summary": "FOREAL réalise un film de lancement global pour le Samsung Galaxy Z Fold8, mettant en avant l'avance technologique de Samsung dans les téléphones pliables avec un ton ludique et décalé.",
+      "summary": "FOREAL réalise un film de lancement global pour le Samsung Galaxy Z Fold8, mettant en avant l'avance technologique de Samsung dans les téléphones pliables avec un ton ludique et une critique subtile d'Apple. Le projet démontre comment le motion design peut valoriser l'innovation produit à travers une narration visuelle percutante.",
       "category": "Motion Graphics",
       "categoryId": "motion",
-      "workflowImpact": "Démontre l'efficacité d'une approche humoristique et provocatrice pour le contenu de lancement produit, inspirant les créatifs à intégrer des critiques créatives dans leurs narratifs commerciaux.",
+      "workflowImpact": "Référence créative pour l'intégration de produits complexes (mécanique pliable) dans des films publicitaires avec une approche narrative et tonale distinctive.",
       "colorPalette": [
-        "#1F1F1F",
-        "#00A4EF",
-        "#FF6B35",
-        "#9D4EDD",
-        "#3A86FF"
+        "#1a1a1a",
+        "#00d4ff",
+        "#ff6b35",
+        "#f0f0f0",
+        "#6366f1"
       ],
       "source": "Stash Media",
       "link": "https://www.stashmedia.tv/foldable-fun-foreal-launches-samsung-galaxy-z-fold8/",
       "date": "2026-11-26",
       "tags": [
-        "launch film",
-        "product marketing",
-        "humor",
-        "Samsung"
+        "film publicitaire",
+        "product motion",
+        "storytelling",
+        "tech launch"
       ],
       "styles": [
-        "UI/UX Motion"
+        "Mixed Media",
+        "Kinetic Typography"
       ],
       "changelog": false,
       "thumb": 4,
       "imageUrl": "http://www.stashmedia.tv/wp-content/uploads/Samsung-Galaxy-ZFold8-global-campaign-film-by-Foreal-STASH-MAGAZINE.jpg"
     },
     {
-      "id": 10,
-      "title": "Iridescent Airlock: Antibody Opens Blade Runner 2099 Series",
-      "summary": "Antibody crée un générique captivant pour Blade Runner 2099 en fusionnant vidéo analogique dégradée, imagerie protéinique et données spectrales pour une esthétique abstraite lumineuse et texturée. Cette ouverture établit une atmosphère cyberpunk sophistiquée mêlant références scientifiques et dégradation visuelle.",
-      "category": "Motion Graphics",
-      "categoryId": "motion",
-      "workflowImpact": "Démontre une technique avancée de compositing mêlant sources organiques (imagerie protéinique) et dégradation numérique, offrant une palette créative pour les designs conceptuels haute résolution avec texture électrochimique.",
+      "id": 11,
+      "title": "Ruxin Liang Shares a Workflow Tip for Keeping Ornatrix Grooms Feeling Fast",
+      "summary": "Ruxin Liang partage une astuce de workflow Ornatrix pour maintenir la performance viewport lors de la création de coiffures complexes dans Maya. La technique consiste à construire l'ensemble de la pile Ornatrix d'une seule traite tout en gardant le viewport réactif.",
+      "category": "Plugins & Updates",
+      "categoryId": "plugins",
+      "workflowImpact": "Optimise la performance viewport lors du grooming en Maya, éliminant les ralentissements itératifs et permettant une itération plus fluide des coiffures complexes.",
       "colorPalette": [
-        "#1a0f2e",
-        "#00d9ff",
-        "#ff006e",
-        "#8b5cf6",
-        "#fbbf24"
+        "#2C3E50",
+        "#E74C3C",
+        "#3498DB",
+        "#2ECC71",
+        "#F39C12"
       ],
-      "source": "Stash Media",
-      "link": "https://www.stashmedia.tv/iridescent-airlock-antibody-opens-blade-runner-2099-series/",
-      "date": "2026-11-25",
+      "source": "Lesterbanks",
+      "link": "https://lesterbanks.com/2026/07/ruxin-liang-shares-tips-keeping-ornatrix-fast/",
+      "date": "2026-07-17",
       "tags": [
-        "compositing avancé",
-        "dégradation analogique",
-        "spectral imaging",
-        "cyberpunk design"
+        "Ornatrix",
+        "Maya",
+        "Grooming",
+        "Viewport Performance"
       ],
       "styles": [
-        "Mixed Media",
         "3D Photoréaliste"
+      ],
+      "changelog": true,
+      "thumb": 2,
+      "imageUrl": "https://lesterbanks.com/lxb_metal/wp-content/uploads/2026/07/feature_Viewport_titled-1024x576.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Creator Spotlight: Ilija Brunck",
+      "summary": "Ilija Brunck est un motion designer dont les films allient simplicité apparente et précision technique conceptuelle. Son approche minimaliste cache une rigueur artistique et une maîtrise technique remarquables.",
+      "category": "Motion Graphics",
+      "categoryId": "motion",
+      "workflowImpact": "Étudier son processus de création permet d'optimiser l'équilibre entre élégance visuelle et complexité technique, améliorant la qualité narrative des projets.",
+      "colorPalette": [
+        "#1a1a1a",
+        "#e8e8e8",
+        "#2d5a7b",
+        "#f0f0f0",
+        "#4a7ba7"
+      ],
+      "source": "Lesterbanks",
+      "link": "https://lesterbanks.com/2026/06/creator-spotlight-ilija-brunck/",
+      "date": "2026-06-10",
+      "tags": [
+        "motion design",
+        "minimalisme",
+        "concept art",
+        "animation"
+      ],
+      "styles": [
+        "Kinetic Typography",
+        "2D Frame-by-frame"
       ],
       "changelog": false,
       "thumb": 1,
-      "imageUrl": "http://www.stashmedia.tv/wp-content/uploads/Blade-Runner-2099-Series-titles-by-Antibody-STASH-MAGAZINE8-1920x804.jpg"
+      "imageUrl": "https://lesterbanks.com/lxb_metal/wp-content/uploads/2026/04/1773121578341.jpeg"
     },
     {
-      "id": 11,
-      "title": "How to Rig with Bendy Bones in Blender",
-      "summary": "Kenan Proffitt démontre comment ajouter du squash and stretch à n'importe quel objet dans Blender en utilisant un rig Bendy Bones basique et adaptable. Cette technique simplifie la création d'animations fluides et organiques.",
+      "id": 13,
+      "title": "GrowFrame Offers an Inspirational Way to Visualize Passion Projects",
+      "summary": "GrowFrame, créé par Miquel Campos (développeur de mGear), est un nouvel outil permettant aux animateurs et artistes de suivre la progression de leurs projets de passion de manière inspirante. Cet outil facilite la visualisation et la documentation de l'évolution créative.",
+      "category": "Plugins & Updates",
+      "categoryId": "plugins",
+      "workflowImpact": "Permet aux motion designers de mieux documenter et visualiser la progression de leurs projets personnels, améliorant la gestion de projet et la motivation créative.",
+      "colorPalette": [
+        "#2E7D32",
+        "#81C784",
+        "#FDD835",
+        "#FF9800",
+        "#E8F5E9"
+      ],
+      "source": "Lesterbanks",
+      "link": "https://lesterbanks.com/2026/06/growframe-offers-an-inspirational-way-to-visualize-passion-projects/",
+      "date": "2026-06-10",
+      "tags": [
+        "mGear",
+        "rigging",
+        "project management",
+        "motion design"
+      ],
+      "styles": [
+        "Kinetic Typography"
+      ],
+      "changelog": true,
+      "thumb": 2,
+      "imageUrl": "https://lesterbanks.com/lxb_metal/wp-content/uploads/2026/06/GrowFrame-app-1024x614.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Get the Character Rig From Brent Forrest’s Like and Follow Short",
+      "summary": "Phoney Baloney, un rig de caractère expressif représentant un smartphone du court métrage viral « Like and Follow », est désormais disponible en téléchargement. Ce rig Maya complet de Brent Forrest offre une base solide pour des animations caractéristiques créatives.",
       "category": "3D & VFX",
       "categoryId": "vfx",
-      "workflowImpact": "Permet aux animateurs de créer rapidement des déformations organiques et du squash/stretch sans rigging complexe, accélérant la production d'animations caractérisées.",
+      "workflowImpact": "Accélère la production d'animations de caractères en offrant un rig professionnel pré-configuré, réduisant le temps de setup et permettant aux animateurs de se concentrer sur la performance créative.",
       "colorPalette": [
-        "#F57C00",
-        "#1976D2",
-        "#7E57C2",
-        "#388E3C",
-        "#212121"
+        "#1A1A1A",
+        "#FF6B35",
+        "#004E89",
+        "#F7F7F7",
+        "#A23B72"
+      ],
+      "source": "Lesterbanks",
+      "link": "https://lesterbanks.com/2026/06/get-the-character-rig-from-brent-forrests-like-and-follow-short/",
+      "date": "2026-06-10",
+      "tags": [
+        "Maya",
+        "Character Rigging",
+        "Animation",
+        "Téléchargement"
+      ],
+      "styles": [
+        "3D Photoréaliste",
+        "Mixed Media"
+      ],
+      "changelog": false,
+      "thumb": 1,
+      "imageUrl": "https://lesterbanks.com/lxb_metal/wp-content/uploads/2026/06/Phoney-Baloney-Character-Rig-for-Maa-1024x576.jpg"
+    },
+    {
+      "id": 15,
+      "title": "21 Martyrs: An Inside Look",
+      "summary": "Lesterbanks analyse en profondeur '21 Martyrs', un film d'animation acclamé et en lice pour les Oscars, qualifié par Glen Keane de puissant et émouvant. Cet aperçu interne explore les techniques et l'approche artistique derrière cette œuvre d'animation ambitieuse.",
+      "category": "Motion Graphics",
+      "categoryId": "motion",
+      "workflowImpact": "Découvrir les techniques narratives et artistiques d'un film d'animation Oscar-nominé offre une source d'inspiration et de bonnes pratiques applicables aux projets d'animation de haut niveau.",
+      "colorPalette": [
+        "#2C1810",
+        "#D4A574",
+        "#8B4513",
+        "#3A2F2F",
+        "#C9A961"
+      ],
+      "source": "Lesterbanks",
+      "link": "https://lesterbanks.com/2025/01/21-martyrs-an-inside-look/",
+      "date": "2025-01-04",
+      "tags": [
+        "animation narrative",
+        "technique de production",
+        "animation d'auteur"
+      ],
+      "styles": [
+        "2D Frame-by-frame",
+        "Mixed Media"
+      ],
+      "changelog": false,
+      "thumb": 4,
+      "imageUrl": "https://lesterbanks.com/lxb_metal/wp-content/uploads/2025/01/Screenshot-2025-01-04-182709.png"
+    },
+    {
+      "id": 16,
+      "title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
+      "summary": "Un nouvel add-on Blender permettant d'embosser ou de graver du texte directement sur n'importe quelle surface 3D, idéal pour la fabrication additive et l'impression 3D. Outil pratique pour ajouter des étiquettes, numéros de pièce ou marquages de version sur les modèles.",
+      "category": "Plugins & Updates",
+      "categoryId": "plugins",
+      "workflowImpact": "Accélère la préparation de modèles 3D pour l'impression en permettant d'appliquer du texte embossé/gravé directement dans Blender, sans exporter vers d'autres logiciels.",
+      "colorPalette": [
+        "#2C3E50",
+        "#E8F4F8",
+        "#3498DB",
+        "#95A5A6",
+        "#1ABC9C"
+      ],
+      "source": "BlenderNation",
+      "link": "https://www.blendernation.com/2026/11/29/emboss-deboss-text-tool-stamp-raised-or-engraved-text-onto-any-face-of-a-model-in-blender-ready-to-print/",
+      "date": "2026-11-29",
+      "tags": [
+        "Blender",
+        "3D printing",
+        "Add-on",
+        "Emboss Deboss"
+      ],
+      "styles": [
+        "3D Photoréaliste"
+      ],
+      "changelog": true,
+      "thumb": 1,
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
+    },
+    {
+      "id": 17,
+      "title": "EF Tools: 21 free browser-based tools for Blender artists",
+      "summary": "EF Tools propose 21 outils gratuits et web-basés pour les artistes Blender, sans installation ni création de compte. Ces outils s'exécutent directement dans le navigateur avec une gestion locale des fichiers.",
+      "category": "Plugins & Updates",
+      "categoryId": "plugins",
+      "workflowImpact": "Accélère le workflow des 3D artists en offrant des utilitaires essentiels accessibles instantanément sans dépendances logicielles, idéal pour les tâches rapides et la collaboration.",
+      "colorPalette": [
+        "#FF6B35",
+        "#004E89",
+        "#F77F00",
+        "#FFFFFF",
+        "#2E3440"
+      ],
+      "source": "BlenderNation",
+      "link": "https://www.blendernation.com/2026/11/29/ef-tools-21-free-browser-based-tools-for-blender-artists/",
+      "date": "2026-11-29",
+      "tags": [
+        "Blender",
+        "Web Tools",
+        "3D Utilities",
+        "Open Source"
+      ],
+      "styles": [
+        "3D Photoréaliste"
+      ],
+      "changelog": true,
+      "thumb": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
+    },
+    {
+      "id": 18,
+      "title": "Sculpting a Girl Marble Bust Statue in Blender",
+      "summary": "Ryan King présente un tutoriel complet de plus de 3 heures sur la création d'un buste en marbre dans Blender, couvrant l'intégralité du processus de sculpture et de rendu.",
+      "category": "3D & VFX",
+      "categoryId": "vfx",
+      "workflowImpact": "Approfondir les techniques de sculpting et de matériaux réalistes dans Blender pour maîtriser la création d'actifs 3D photoréalistes destinés aux projets professionnels.",
+      "colorPalette": [
+        "#F5F5F5",
+        "#D3D3D3",
+        "#808080",
+        "#4A4A4A",
+        "#E8D5C4"
+      ],
+      "source": "BlenderNation",
+      "link": "https://www.blendernation.com/2026/11/29/sculpting-a-girl-marble-bust-statue-in-blender/",
+      "date": "2026-11-29",
+      "tags": [
+        "Blender",
+        "Sculpting",
+        "Marble",
+        "3D Modeling"
+      ],
+      "styles": [
+        "3D Photoréaliste"
+      ],
+      "changelog": false,
+      "thumb": 3,
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
+    },
+    {
+      "id": 19,
+      "title": "How to Rig with Bendy Bones in Blender",
+      "summary": "Tutoriel sur l'utilisation des Bendy Bones dans Blender pour ajouter du squash and stretch à n'importe quel objet. Kenan Proffitt démontre comment créer un rig adaptable à différents scénarios d'animation.",
+      "category": "3D & VFX",
+      "categoryId": "vfx",
+      "workflowImpact": "Accélère la création de rigs expressifs avec squash and stretch automatisé, réduisant le temps de setup et permettant une réutilisabilité rapide sur plusieurs projets.",
+      "colorPalette": [
+        "#FF6B35",
+        "#004E89",
+        "#F7B801",
+        "#1B998B",
+        "#2D3436"
       ],
       "source": "BlenderNation",
       "link": "https://www.blendernation.com/2026/11/28/how-to-rig-with-bendy-bones-in-blender/",
@@ -331,289 +574,166 @@
         "Blender",
         "Bendy Bones",
         "Rigging",
-        "Squash & Stretch"
+        "Squash and Stretch"
       ],
       "styles": [
         "3D Photoréaliste",
-        "Cel Animation"
+        "Mixed Media"
       ],
       "changelog": false,
       "thumb": 0,
       "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
     },
     {
-      "id": 12,
+      "id": 20,
       "title": "Vertex Wizards Cyber Sale: 35% off Barcane, Dewmancy, Realistic Glass Shader 2 and the scan libraries",
-      "summary": "Vertex Wizards propose une réduction de 35% sur ses produits phares incluant Barcane, Dewmancy et Realistic Glass Shader 2 durant sa Cyber Sale jusqu'au 2 décembre. Une opportunité pour acquérir des shaders et libraries de scan professionnels à prix réduit.",
+      "summary": "Vertex Wizards propose une réduction de 35% sur ses produits phares incluant Barcane, Dewmancy, Realistic Glass Shader 2 et ses bibliothèques de scan lors de la Cyber Sale jusqu'au 2 décembre. Cette offre couvre des outils essentiels pour le shading et la création d'effets réalistes en Blender.",
       "category": "Plugins & Updates",
       "categoryId": "plugins",
-      "workflowImpact": "Accès à des outils shader haut de gamme et des libraires de scan à prix réduit pour accélérer la création de matériaux réalistes en 3D.",
+      "workflowImpact": "Accès à des shaders procéduraux et des bibliothèques de scan à prix réduit pour accélérer la création de matériaux réalistes et d'effets visuels complexes en Blender.",
       "colorPalette": [
         "#1a1a2e",
         "#0f3460",
         "#16c784",
         "#e94560",
-        "#f39c12"
+        "#f1f5fe"
       ],
       "source": "BlenderNation",
       "link": "https://www.blendernation.com/2026/11/28/vertex-wizards-cyber-sale-35-off-barcane-dewmancy-realistic-glass-shader-2-and-the-scan-libraries/",
       "date": "2026-11-28",
       "tags": [
         "Blender",
-        "Shaders",
-        "Realistic Glass Shader",
-        "Scan Libraries"
+        "Shading",
+        "Vertex Wizards",
+        "Procedural"
       ],
       "styles": [
-        "3D Photoréaliste"
+        "3D Photoréaliste",
+        "Mixed Media"
       ],
       "changelog": true,
       "thumb": 0,
       "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
     },
     {
-      "id": 13,
-      "title": "Blender 5.3 splash screen study: explore the OVERGROWN production file",
-      "summary": "Blender Studio détaille le fichier de production du splash screen Blender 5.3 issu du projet OVERGROWN, disponible en téléchargement CC-BY pour explorer les shaders gouache, la setup de fourrure et le compositing avancé.",
-      "category": "3D & VFX",
-      "categoryId": "vfx",
-      "workflowImpact": "Accès à un fichier de production professionnel pour apprendre les techniques de shading gouache, simulation de fourrure et compositing directement utilisables dans vos projets.",
-      "colorPalette": [
-        "#8B7355",
-        "#6B5D4F",
-        "#A89968",
-        "#C9B896",
-        "#4A5D3A"
-      ],
-      "source": "BlenderNation",
-      "link": "https://www.blendernation.com/2026/11/28/blender-5-3-splash-screen-study-explore-the-overgrown-production-file/",
-      "date": "2026-11-28",
-      "tags": [
-        "Blender",
-        "Shader Gouache",
-        "Fur Setup",
-        "Compositing"
-      ],
-      "styles": [
-        "3D Photoréaliste",
-        "Mixed Media"
-      ],
-      "changelog": false,
-      "thumb": 1,
-      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      "id": 14,
-      "title": "Best of Blender Artists: 2026-48",
-      "summary": "Showcase hebdomadaire des meilleures créations de la communauté Blender Artists, mettant en avant les travaux d'artistes 3D talentueux. Une sélection curatée de projets variés démontrant les capacités créatives et techniques de Blender.",
-      "category": "3D & VFX",
-      "categoryId": "vfx",
-      "workflowImpact": "Découvrir des techniques innovantes et des cas d'usage concrets inspirent les motion designers à explorer nouvelles approches dans leurs projets Blender.",
-      "colorPalette": [
-        "#FF6B35",
-        "#004E89",
-        "#1B998B",
-        "#F7DC6F",
-        "#2C3E50"
-      ],
-      "source": "BlenderNation",
-      "link": "https://www.blendernation.com/2026/11/28/best-of-blender-artists-2026-48/",
-      "date": "2026-11-28",
-      "tags": [
-        "Blender",
-        "3D Modeling",
-        "Community Spotlight",
-        "Digital Art"
-      ],
-      "styles": [
-        "3D Photoréaliste",
-        "Mixed Media"
-      ],
-      "changelog": false,
-      "thumb": 3,
-      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      "id": 15,
-      "title": "Audio Lip Sync Pro – audio-driven lip-sync blendshape animation",
-      "summary": "Audio Lip Sync Pro est un add-on Blender qui génère automatiquement des animations de synchronisation labiale (blendshapes) à partir de fichiers audio, traités localement sur votre machine. Cet outil simplifie considérablement la production de lip-sync, traditionnellement chronophage en animation 3D.",
+      "id": 21,
+      "title": "The Gnomon Workshop releases Introduction to ZBrush 2024",
+      "summary": "Gnomon Workshop propose une formation mise à jour sur ZBrush 2024, couvrant les fondamentaux de la sculpture numérique avec Madeleine Scott-Spencer. Idéale pour maîtriser les nouveautés et workflows de la version 2024.",
       "category": "Plugins & Updates",
       "categoryId": "plugins",
-      "workflowImpact": "Élimine le travail manuel de synchronisation labiale, réduisant le temps de production d'animation 3D et permettant aux animateurs de se concentrer sur les détails expressifs du personnage.",
+      "workflowImpact": "Accélère la montée en compétence sur ZBrush 2024, permettant aux motion designers d'intégrer rapidement la sculpture numérique dans leurs pipelines 3D et de profiter des améliorations de la version actuelle.",
       "colorPalette": [
-        "#2E3440",
-        "#88C0D0",
-        "#81A1C1",
-        "#B48EAD",
-        "#A3BE8C"
+        "#2C3E50",
+        "#E74C3C",
+        "#3498DB",
+        "#95A5A6",
+        "#1ABC9C"
       ],
-      "source": "BlenderNation",
-      "link": "https://www.blendernation.com/2026/11/28/audio-lip-sync-pro-audio-driven-lip-sync-blendshape-animation/",
-      "date": "2026-11-28",
+      "source": "CG Channel",
+      "link": "https://www.cgchannel.com/2024/09/the-gnomon-workshop-releases-introduction-to-zbrush-2024/",
+      "date": "2024-09-29",
       "tags": [
-        "Blender",
-        "lip-sync",
-        "blendshapes",
-        "audio-driven animation"
+        "ZBrush 2024",
+        "Sculpture Numérique",
+        "Tutoriel"
       ],
       "styles": [
         "3D Photoréaliste"
-      ],
-      "changelog": true,
-      "thumb": 0,
-      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      "id": 16,
-      "title": "Turn 360° footage into Gaussian Splats with KIRI Engine 4.4",
-      "summary": "KIRI Engine 4.4 permet de convertir des vidéos 360° en Gaussian Splats directement depuis iOS, Android et web. Une promotion Cyber Week offre 50% de réduction sur l'édition Pro.",
-      "category": "3D & VFX",
-      "categoryId": "vfx",
-      "workflowImpact": "Accélère la création d'assets 3D photoréalistes à partir de captures 360°, réduisant le temps de scanning et de post-production pour les environnements immersifs.",
-      "colorPalette": [
-        "#1a1a2e",
-        "#0f3460",
-        "#16c784",
-        "#e94560",
-        "#f1f5f9"
-      ],
-      "source": "CG Channel",
-      "link": "https://www.cgchannel.com/2026/11/turn-your-360-footage-into-gaussian-splats-with-kiri-engine-4-4/",
-      "date": "2026-11-27",
-      "tags": [
-        "Gaussian Splats",
-        "3D Scanning",
-        "360° Video",
-        "Realtime 3D"
-      ],
-      "styles": [
-        "3D Photoréaliste",
-        "Mixed Media"
-      ],
-      "changelog": false,
-      "thumb": 1,
-      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      "id": 17,
-      "title": "Black Friday, Cyber Week and New Year 2026 deals for CG artists",
-      "summary": "CG Channel recense plus de 180 réductions saisonnières sur les logiciels CG, plugins, assets et matériel pour artistes 3D. Une compilation complète des meilleures offres Black Friday, Cyber Week et Nouvel An 2026.",
-      "category": "Plugins & Updates",
-      "categoryId": "plugins",
-      "workflowImpact": "Accès à une sélection curatée de réductions majeures permettant aux motion designers d'optimiser leur investissement technologique et logiciel.",
-      "colorPalette": [
-        "#1a1a1a",
-        "#FF6B35",
-        "#F7931E",
-        "#00A8E8",
-        "#C41E3A"
-      ],
-      "source": "CG Channel",
-      "link": "https://www.cgchannel.com/2026/11/black-friday-cyber-week-and-new-year-2026-deals-for-cg-artists/",
-      "date": "2026-11-27",
-      "tags": [
-        "Black Friday",
-        "ZBrush",
-        "Adobe Creative Suite",
-        "3D Assets"
-      ],
-      "styles": [
-        "3D Photoréaliste",
-        "Mixed Media"
       ],
       "changelog": true,
       "thumb": 4,
       "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
     },
     {
-      "id": 18,
-      "title": "OctaneStudio+ 2027 launches with Greyscalegorilla x KitBash3D",
-      "summary": "OctaneStudio+ 2027 lance une collaboration exclusive avec Greyscalegorilla et KitBash3D, proposant des assets premium et crédits cloud en offre Black Friday.",
-      "category": "3D & VFX",
-      "categoryId": "vfx",
-      "workflowImpact": "Accès à une bibliothèque d'assets 3D professionnels et à des ressources cloud pour accélérer la production de rendus photoréalistes sans infrastructure locale coûteuse.",
-      "colorPalette": [
-        "#1a1a1a",
-        "#ff6b35",
-        "#f7f7f7",
-        "#4a90e2",
-        "#00d9ff"
-      ],
-      "source": "CG Channel",
-      "link": "https://www.cgchannel.com/2026/11/octanestudio-2027-launches-with-greyscalegorilla-x-kitbash3d-and-more/",
-      "date": "2026-11-27",
-      "tags": [
-        "Octane Render",
-        "Asset Library",
-        "Cloud Rendering",
-        "3D Assets"
-      ],
-      "styles": [
-        "3D Photoréaliste"
-      ],
-      "changelog": false,
-      "thumb": 0,
-      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
-    },
-    {
-      "id": 19,
-      "title": "Nekki releases Cascadeur 2026.3 and offers 40% off for Black Friday",
-      "summary": "Nekki lance Cascadeur 2026.3 avec de nouveaux outils d'animation faciale et de rigging de créatures, assistés par l'IA. Une réduction Black Friday de 40% est proposée.",
-      "category": "AI Animation",
-      "categoryId": "ai",
-      "workflowImpact": "Accélère significativement la création d'animations faciales complexes et de rigging de créatures grâce à l'IA, réduisant le temps de production et améliorant la qualité des détails expressifs.",
+      "id": 22,
+      "title": "Free Nuke plugin pScatter ‘breaks up your perfect CG renders’",
+      "summary": "pScatter est un plugin Nuke gratuit qui utilise des données de position pour ajouter des imperfections et du réalisme aux rendus 3D provenant de Blender, Houdini et Maya. Cet outil permet d'humaniser facilement les rendus CG parfaits en post-production.",
+      "category": "Plugins & Updates",
+      "categoryId": "plugins",
+      "workflowImpact": "Accélère l'ajout de détails chaotiques et de variations texturelles directement dans Nuke, éliminant le besoin de retouches manuelles ou de re-rendus 3D.",
       "colorPalette": [
         "#2C3E50",
         "#E74C3C",
         "#3498DB",
-        "#F39C12",
-        "#27AE60"
+        "#95A5A6",
+        "#1ABC9C"
       ],
       "source": "CG Channel",
-      "link": "https://www.cgchannel.com/2026/11/nekki-releases-cascadeur-2026-3-and-offers-40-off-for-black-friday/",
-      "date": "2026-11-26",
+      "link": "https://www.cgchannel.com/2024/09/free-nuke-plugin-pscatter-breaks-up-your-perfect-cg-renders/",
+      "date": "2024-09-29",
       "tags": [
-        "Cascadeur",
-        "Animation faciale",
-        "Rigging créatures",
-        "IA-assistée"
+        "Nuke",
+        "pScatter",
+        "CG imperfections",
+        "post-production"
       ],
       "styles": [
         "3D Photoréaliste",
-        "Cel Animation"
+        "Mixed Media"
+      ],
+      "changelog": true,
+      "thumb": 5,
+      "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
+    },
+    {
+      "id": 23,
+      "title": "Free tool: 3DGS Render renders 3D Gaussian Splats inside Blender",
+      "summary": "Un nouvel add-on gratuit permet de manipuler et renderer directement les 3D Gaussian Splats dans Blender, offrant un workflow intégré pour les scans 3DGS. Développé par le créateur de Kiri Engine, cet outil simplifie l'import et l'édition de ces données volumétriques.",
+      "category": "3D & VFX",
+      "categoryId": "vfx",
+      "workflowImpact": "Élimine les étapes d'export/import externes en permettant de travailler nativement avec les 3DGS dans Blender, accélérant la production VFX et les pipelines de scan 3D.",
+      "colorPalette": [
+        "#1E3A8A",
+        "#F97316",
+        "#10B981",
+        "#6366F1",
+        "#F3F4F6"
+      ],
+      "source": "CG Channel",
+      "link": "https://www.cgchannel.com/2024/09/free-tool-3dgs-render-renders-3d-gaussian-splats-inside-blender/",
+      "date": "2024-09-28",
+      "tags": [
+        "Blender",
+        "3D Gaussian Splats",
+        "3DGS",
+        "Add-on"
+      ],
+      "styles": [
+        "3D Photoréaliste",
+        "Mixed Media"
       ],
       "changelog": false,
       "thumb": 2,
       "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
     },
     {
-      "id": 20,
-      "title": "Tutorial: Introduction to Marvelous Designer",
-      "summary": "Un tutoriel d'introduction à Marvelous Designer, le logiciel de simulation de vêtements 3D standard dans les industries du jeu vidéo et des VFX. Guide complet pour débuter avec cet outil essentiel pour la création de drapés et de tissus réalistes.",
+      "id": 24,
+      "title": "Unity previews its roadmap for Unity 6.1 and beyond",
+      "summary": "Unity annonce sa feuille de route pour la version 6.1 et les versions ultérieures, avec des mises à jour majeures en 2025 concernant le shading, le rendering, l'animation et la création de mondes. Ces améliorations renforceront les capacités de production pour les motion designers et créateurs 3D.",
       "category": "3D & VFX",
       "categoryId": "vfx",
-      "workflowImpact": "Accélérer la création de vêtements 3D et de simulations de tissus réalistes, éliminant les allers-retours manuels pour les assets humanoïdes en production VFX et jeux.",
+      "workflowImpact": "Les mises à jour de shading et rendering permettront aux motion designers d'accélérer la production d'assets 3D photoréalistes et d'optimiser les pipelines d'animation complexes dans Unity.",
       "colorPalette": [
-        "#2C3E50",
-        "#E8F4F8",
-        "#3498DB",
-        "#95A5A6",
-        "#1ABC9C"
+        "#FFFFFF",
+        "#1F1F1F",
+        "#FF6B00",
+        "#4A90E2",
+        "#A23E48"
       ],
       "source": "CG Channel",
-      "link": "https://www.cgchannel.com/2026/11/tutorial-introduction-to-marvelous-designer-2/",
-      "date": "2026-11-26",
+      "link": "https://www.cgchannel.com/2024/09/unity-previews-its-roadmap-for-unity-6-1-and-beyond/",
+      "date": "2024-09-26",
       "tags": [
-        "Marvelous Designer",
-        "simulation tissu",
-        "3D clothing",
-        "workflow VFX"
+        "Unity",
+        "Rendering",
+        "Animation 3D",
+        "Shading"
       ],
       "styles": [
         "3D Photoréaliste"
       ],
       "changelog": false,
-      "thumb": 0,
+      "thumb": 3,
       "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop"
     }
   ]
